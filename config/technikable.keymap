@@ -12,6 +12,12 @@
 #define RAISE 2
 #define SYS   3
 
+/ {
+    chosen {
+        zmk,physical-layout = &dual_2u_layout;
+    };
+};
+
 &soft_off {
     hold-time-ms = <2000>; // Requires a 2-second hold to power down
 };
